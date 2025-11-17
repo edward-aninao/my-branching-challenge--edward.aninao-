@@ -1,4 +1,4 @@
 Welcome to my Git branching challenge!
- Line 1: Edited by <your name> on feature branch
+ Line 1: Edited by Edward.Aninao on feature branch
  Line 2: Original content
  Line 3: Original content
